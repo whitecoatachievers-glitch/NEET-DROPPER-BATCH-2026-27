@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whitecoat Achievers | Elite NEET 2026-27 Protégé Program</title>
+    <meta name="description" content="A doctor-led mentorship program for elite NEET 2026-27 aspirants. 15/30 seats filled.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    
+    <!-- Frameworks & Icons -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#000000',
+                        crimson: '#dc2626',
+                        surgical: '#450a0a',
+                        gold: '#D4AF37',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Instrument Serif', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #000000; color: #ffffff; overflow-x: hidden; }
+        
+        .glass-dark {
+            background: rgba(10, 10, 10, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(220, 38, 38, 0.2);
+        }
+        
+        .red-gradient-text {
+            background: linear-gradient(to right, #ff4d4d, #dc2626, #7f1d1d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .surgical-pattern {
+            background-image: radial-gradient(circle at 1px 1px, rgba(220, 38, 38, 0.1) 1px, transparent 0);
+            background-size: 30px 30px;
+        }
+
+        .glow-red:hover {
+            box-shadow: 0 0 30px rgba(220, 38, 38, 0.3);
+            border-color: rgba(220, 38, 38, 0.6);
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .btn-critical {
+            position: relative;
+            background: linear-gradient(135deg, #dc2626 0%, #7f1d1d 100%);
+            box-shadow: 0 10px 40px -10px rgba(220, 38, 38, 0.5);
+            transition: all 0.3s ease;
+        }
+
+        .btn-critical:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 50px -5px rgba(220, 38, 38, 0.7);
+        }
+
+        .ticker-wrap {
+            background: #dc2626;
+            color: white;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            padding: 8px 0;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .ticker-content {
+            display: inline-block;
+            animation: ticker 30s linear infinite;
+        }
+
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .doctor-card {
+            background: linear-gradient(180deg, rgba(20, 20, 20, 0.5) 0%, rgba(69, 10, 10, 0.2) 100%);
+        }
+    </style>
+</head>
+<body class="surgical-pattern">
+
+    <!-- Urgency Ticker -->
+    <div class="ticker-wrap fixed top-0 w-full z-[60] text-[10px] md:text-xs">
+        <div class="ticker-content">
+            CRITICAL UPDATE: 15/30 SEATS FILLED • NEET 2026-27 DROPPER BATCH • SELECTION VIA DOCTOR INTERVIEW ONLY • APPLICANTS FROM 12+ STATES ALREADY REGISTERED • LIMIT EXHAUSTING FAST •&nbsp;
+            CRITICAL UPDATE: 15/30 SEATS FILLED • NEET 2026-27 DROPPER BATCH • SELECTION VIA DOCTOR INTERVIEW ONLY • APPLICANTS FROM 12+ STATES ALREADY REGISTERED • LIMIT EXHAUSTING FAST •
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-8 w-full z-50 transition-all duration-500">
+        <div class="container mx-auto px-6">
+            <div class="glass-dark rounded-full py-4 px-8 flex justify-between items-center border-white/5">
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 bg-crimson rounded-lg flex items-center justify-center rotate-45">
+                        <i class="fa-solid fa-plus text-white text-sm -rotate-45"></i>
+                    </div>
+                    <span class="text-xl font-black tracking-tighter uppercase">Whitecoat<span class="text-crimson">Achievers</span></span>
+                </div>
+                <div class="hidden md:flex gap-10 items-center text-[10px] font-black tracking-[0.2em] uppercase">
+                    <a href="#why" class="hover:text-crimson transition-colors">The Protocol</a>
+                    <a href="#logic" class="hover:text-crimson transition-colors">Surgical Logic</a>
+                    <a href="#admission" class="hover:text-crimson transition-colors">Admission</a>
+                    <a href="https://clpcarroll.page.link/7ksT" class="text-crimson border-b-2 border-crimson pb-1">App Login</a>
+                </div>
+                <a href="https://clpcarroll.page.link/7ksT" class="bg-white text-black px-6 py-2 rounded-full font-black text-xs uppercase tracking-widest hover:bg-crimson hover:text-white transition-all">Apply Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-32 pb-20 overflow-hidden">
+        <!-- Background Vignette -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(220,38,38,0.05)_0%,transparent_70%)]"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <div class="max-w-5xl mx-auto">
+                <div class="reveal-up inline-flex items-center gap-2 px-6 py-2 border border-crimson/30 rounded-full bg-crimson/10 text-crimson text-[10px] font-black tracking-[0.3em] uppercase mb-10">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-red-600"></span>
+                    </span>
+                    50% Seats Exhausted
+                </div>
+                
+                <h1 class="reveal-up text-5xl md:text-[7rem] font-black leading-[0.85] mb-8 tracking-tighter">
+                    LEARN FROM A <br>
+                    <span class="font-serif italic font-light red-gradient-text">DOCTOR</span> <br>
+                    TO BECOME ONE.
+                </h1>
+
+                <p class="reveal-up text-lg md:text-2xl text-slate-400 max-w-3xl mx-auto mb-12 leading-relaxed font-light">
+                    Why learn from a teacher who never cleared the exam? 
+                    Join the <span class="text-white font-bold underline decoration-crimson underline-offset-4">Elite 30 Protégé Batch</span>. 
+                    NEET 2026-27 specialized curriculum for serious droppers.
+                </p>
+                
+                <div class="reveal-up flex flex-col md:flex-row gap-8 justify-center items-center">
+                    <a href="https://clpcarroll.page.link/7ksT" class="btn-critical text-white px-12 py-6 rounded-2xl font-black text-xl tracking-tighter hover:scale-105">
+                        SECURE 1 OF THE FINAL 15 SEATS
+                    </a>
+                    
+                    <div class="text-left border-l border-white/10 pl-6">
+                        <div class="text-4xl font-black text-white">15<span class="text-crimson">/30</span></div>
+                        <div class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Slots Remaining</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Doctor vs Teacher Paradox -->
+    <section id="why" class="py-32 relative bg-obsidian">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="reveal-left">
+                    <h2 class="text-4xl md:text-6xl font-black mb-8 uppercase tracking-tighter leading-none">
+                        The <span class="text-crimson">Paradox</span> of <br>Mass Coaching
+                    </h2>
+                    <p class="text-xl text-slate-400 mb-8 leading-relaxed">
+                        In a regular coaching factory, you are taught by employees. At Whitecoat Achievers, you are mentored by practicing doctors. 
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex gap-6 items-start">
+                            <div class="w-12 h-12 rounded-full bg-crimson/20 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-microscope text-crimson text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Clinical Logic</h4>
+                                <p class="text-slate-500 italic">"Teachers follow textbooks. Doctors follow logic. We teach you how a medical professional thinks."</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 items-start">
+                            <div class="w-12 h-12 rounded-full bg-crimson/20 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-heart-pulse text-crimson text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Drop Strategy 2.0</h4>
+                                <p class="text-slate-500 italic">"The 2026-27 cycle requires surgical efficiency, not more hours of study. We cut the fluff."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reveal-right relative">
+                    <div class="glass-dark p-12 rounded-[2rem] border-crimson/40 relative z-10">
+                        <div class="text-crimson font-black text-5xl mb-4">15</div>
+                        <div class="text-white font-bold uppercase tracking-widest mb-8">Seats Already Claimed</div>
+                        <div class="space-y-4">
+                            <div class="w-full h-4 bg-white/5 rounded-full overflow-hidden">
+                                <div class="w-1/2 h-full bg-crimson shadow-[0_0_15px_rgba(220,38,38,0.8)]"></div>
+                            </div>
+                            <div class="flex justify-between text-[10px] font-black uppercase tracking-widest text-slate-500">
+                                <span>Batch Open</span>
+                                <span class="text-crimson">50% FILLED</span>
+                                <span>Closed</span>
+                            </div>
+                        </div>
+                        <div class="mt-10 p-6 bg-crimson/5 border border-crimson/20 rounded-xl">
+                            <p class="text-sm italic text-slate-300">"We reject 60% of applicants. We only take those with the surgical grit to survive the 2026-27 cycle."</p>
+                        </div>
+                    </div>
+                    <!-- Decorative back elements -->
+                    <div class="absolute -top-10 -right-10 w-64 h-64 bg-crimson/10 blur-[100px] rounded-full"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Surgical Methodology -->
+    <section id="logic" class="py-32">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-6xl font-black uppercase tracking-tighter mb-4">The <span class="text-crimson">Surgical</span> Protocol</h2>
+                <p class="text-slate-500 font-bold uppercase tracking-[0.3em] text-sm">Engineered for the 2026-27 NEET Cycle</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Physics -->
+                <div class="reveal-up doctor-card p-10 rounded-3xl border border-white/5 glow-red">
+                    <div class="text-crimson text-4xl mb-6"><i class="fa-solid fa-wave-square"></i></div>
+                    <h3 class="text-2xl font-bold mb-4 uppercase">Logic-Driven Physics</h3>
+                    <p class="text-slate-400 leading-relaxed mb-6">Stop memorizing derivations. We map physics concepts to clinical scenarios, making complex mechanics intuitive and permanent.</p>
+                    <div class="text-[10px] font-black text-crimson uppercase tracking-widest">Efficiency: 45 Sec/Solve</div>
+                </div>
+                <!-- Biology -->
+                <div class="reveal-up doctor-card p-10 rounded-3xl border border-white/5 glow-red" style="transition-delay: 0.1s">
+                    <div class="text-crimson text-4xl mb-6"><i class="fa-solid fa-dna"></i></div>
+                    <h3 class="text-2xl font-bold mb-4 uppercase">Anatomical Biology</h3>
+                    <p class="text-slate-400 leading-relaxed mb-6">NCERT is your Bible, but we are the High Priests. We dissect every line of the syllabus with clinical depth and visual mapping.</p>
+                    <div class="text-[10px] font-black text-crimson uppercase tracking-widest">Retention: 98% Recall Rate</div>
+                </div>
+                <!-- Chemistry -->
+                <div class="reveal-up doctor-card p-10 rounded-3xl border border-white/5 glow-red" style="transition-delay: 0.2s">
+                    <div class="text-crimson text-4xl mb-6"><i class="fa-solid fa-flask-vial"></i></div>
+                    <h3 class="text-2xl font-bold mb-4 uppercase">Molecular Chemistry</h3>
+                    <p class="text-slate-400 leading-relaxed mb-6">Organic isn't about reactions; it's about mechanisms. We teach you to predict outcomes like a pharmacologist would.</p>
+                    <div class="text-[10px] font-black text-crimson uppercase tracking-widest">Accuracy: Zero-Error System</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission & App -->
+    <section id="admission" class="py-32 bg-gradient-to-b from-obsidian to-surgical/20">
+        <div class="container mx-auto px-6">
+            <div class="glass-dark p-12 md:p-20 rounded-[3rem] border-white/5 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-10 opacity-10">
+                    <i class="fa-solid fa-user-doctor text-[15rem]"></i>
+                </div>
+                
+                <div class="max-w-2xl">
+                    <h2 class="text-4xl md:text-6xl font-black mb-8 uppercase tracking-tighter">Your <span class="text-crimson">Admission</span> <br>Diagnostic</h2>
+                    <p class="text-xl text-slate-400 mb-10">Selection is not based on your past marks, but on your current analytical grit. Download our proprietary app to start the diagnostic.</p>
+                    
+                    <div class="flex flex-wrap gap-6 mb-12">
+                        <div class="flex items-center gap-4 bg-white/5 px-6 py-4 rounded-2xl border border-white/10">
+                            <i class="fa-brands fa-google-play text-2xl text-white"></i>
+                            <div>
+                                <div class="text-[8px] uppercase font-bold text-slate-500 leading-none">Android Access</div>
+                                <a href="https://clpcarroll.page.link/7ksT" class="text-lg font-black text-white">GET APP</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white/5 px-6 py-4 rounded-2xl border border-white/10">
+                            <i class="fa-brands fa-apple text-2xl text-white"></i>
+                            <div>
+                                <div class="text-[8px] uppercase font-bold text-slate-500 leading-none">iOS Access</div>
+                                <a href="https://apps.apple.com/us/app/classplus/id1324522260" class="text-lg font-black text-white">GET APP</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="inline-flex items-center gap-4 px-6 py-3 bg-crimson/10 border border-crimson/30 rounded-xl">
+                        <span class="text-slate-400 font-bold text-xs uppercase">Org Code:</span>
+                        <span class="text-white font-black text-2xl tracking-[0.3em]">BXJNBY</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wall of Results -->
+    <section class="py-32">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-16">
+                <h2 class="text-4xl md:text-6xl font-black uppercase tracking-tighter italic">Wall of <br><span class="text-crimson">Survival</span></h2>
+                <div class="hidden md:block text-right">
+                    <div class="text-5xl font-black text-white italic">30-45%</div>
+                    <div class="text-[10px] font-bold text-crimson uppercase tracking-[0.3em]">Selection Benchmark</div>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="reveal-up doctor-card p-8 rounded-2xl border border-white/5">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-slate-800 border border-crimson/50"></div>
+                        <div>
+                            <h4 class="font-black uppercase">Shilpa Das</h4>
+                            <p class="text-[10px] text-crimson font-bold uppercase tracking-widest">GMC Admitted</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm italic">"I was a dropper for 2 years. I joined Whitecoat for the logic. My score jumped by 190 points because for the first time, I understood the 'Why' behind Physics."</p>
+                </div>
+                <div class="reveal-up doctor-card p-8 rounded-2xl border border-white/5" style="transition-delay: 0.1s">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-slate-800 border border-crimson/50"></div>
+                        <div>
+                            <h4 class="font-black uppercase">Animesh Baruah</h4>
+                            <p class="text-[10px] text-crimson font-bold uppercase tracking-widest">JMC Admitted</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm italic">"Learning Bio from a surgeon made NCERT come alive. It wasn't about memorizing anymore, it was about visualizing the human body."</p>
+                </div>
+                <div class="reveal-up bg-crimson p-8 rounded-2xl flex flex-col justify-center items-center text-center">
+                    <div class="text-5xl font-black text-white mb-2 leading-none">AIR <br>1xxx</div>
+                    <p class="text-white/80 font-bold uppercase text-[10px] tracking-widest mt-4">Verified Results Only</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Call -->
+    <section class="py-40 relative text-center">
+        <div class="container mx-auto px-6 relative z-10">
+            <h2 class="reveal-up text-6xl md:text-[8rem] font-black uppercase mb-10 leading-[0.8] tracking-tighter">
+                THE CLOCK IS <br><span class="red-gradient-text italic font-serif">BLEEDING</span>.
+            </h2>
+            <p class="reveal-up text-xl md:text-3xl text-slate-400 max-w-3xl mx-auto mb-16 font-light">
+                15 Seats are gone. Once the 30th seat is filled, the program locks. 
+                Don't waste another drop year in a factory.
+            </p>
+            
+            <a href="https://clpcarroll.page.link/7ksT" class="btn-critical inline-block text-white px-16 py-8 rounded-2xl font-black text-3xl tracking-tighter uppercase">
+                Apply for Selection Now
+            </a>
+            
+            <div class="mt-16 flex justify-center gap-10 opacity-30 grayscale invert">
+                <i class="fa-solid fa-certificate text-4xl"></i>
+                <i class="fa-solid fa-shield-halved text-4xl"></i>
+                <i class="fa-solid fa-user-check text-4xl"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 border-t border-white/5">
+        <div class="container mx-auto px-6 text-center">
+            <div class="text-2xl font-black uppercase tracking-tighter mb-8">Whitecoat<span class="text-crimson">Achievers</span></div>
+            <div class="flex justify-center gap-8 text-slate-500 mb-12 uppercase text-[10px] font-black tracking-widest">
+                <a href="#" class="hover:text-white">Protocol</a>
+                <a href="#" class="hover:text-white">Legal</a>
+                <a href="#" class="hover:text-white">Support</a>
+                <a href="#" class="hover:text-white">The Doctor's Blog</a>
+            </div>
+            <p class="text-slate-700 text-[10px] font-bold uppercase tracking-[0.4em]">&copy; 2026-27 Whitecoat Achievers. Surgical Education Precision.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/917002481990?text=Hello%20Whitecoat%20Achievers,%20I%20want%20to%20apply%20for%20the%20Elite%2030%20Batch%20for%20NEET%202026-27." 
+       class="fixed bottom-10 right-10 z-[60] group">
+        <div class="absolute -inset-4 bg-crimson/20 rounded-full blur-xl group-hover:bg-crimson/40 transition-all"></div>
+        <div class="relative w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center text-3xl shadow-2xl hover:scale-110 transition-transform">
+            <i class="fa-brands fa-whatsapp"></i>
+        </div>
+    </a>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full z-[70] p-4 flex gap-3 bg-obsidian/80 backdrop-blur-xl border-t border-white/10">
+        <a href="https://clpcarroll.page.link/7ksT" class="flex-[2] bg-crimson text-white font-black py-5 rounded-2xl text-center text-xs uppercase tracking-[0.2em] shadow-xl shadow-crimson/20">Final 15 Seats Left</a>
+        <a href="https://wa.me/917002481990" class="flex-1 bg-white/5 border border-white/10 text-white font-black py-5 rounded-2xl text-center text-xs uppercase"><i class="fa-solid fa-phone"></i></a>
+    </div>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Navbar Animation
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 100) {
+                nav.style.transform = 'translateY(-20px)';
+            } else {
+                nav.style.transform = 'translateY(0)';
+            }
+        });
+
+        // GSAP Revelations
+        gsap.utils.toArray('.reveal-up').forEach((el) => {
+            gsap.from(el, {
+                y: 60,
+                opacity: 0,
+                duration: 1.2,
+                ease: "power4.out",
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top 90%"
+                }
+            });
+        });
+
+        gsap.from('.reveal-left', {
+            x: -100,
+            opacity: 0,
+            duration: 1.5,
+            ease: "expo.out",
+            scrollTrigger: {
+                trigger: '.reveal-left',
+                start: "top 80%"
+            }
+        });
+
+        gsap.from('.reveal-right', {
+            x: 100,
+            opacity: 0,
+            duration: 1.5,
+            ease: "expo.out",
+            scrollTrigger: {
+                trigger: '.reveal-right',
+                start: "top 80%"
+            }
+        });
+
+        // Medical Cross cursor/glow effect (Subtle)
+        document.body.addEventListener('mousemove', (e) => {
+            const x = e.clientX;
+            const y = e.clientY;
+            // You could add a custom follower here if needed for premium feel
+        });
+    </script>
+</body>
+</html>
